@@ -329,6 +329,17 @@
       "schemaUrl": "/types/stappenplan/v1/schema.json",
       "exampleDataUrl": "/types/stappenplan/v1/example.json",
       "description": "Doorloop uitleg met afbeeldingen en code, JavaScript-syntaxkleuren en vetgedrukte fragmenten. Koppel instanties om analogie en code samen te doorlopen."
+    },
+    {
+      "id": "interactieve-uitleg",
+      "type": "assignment-type",
+      "name": "Interactieve uitleg",
+      "version": "v1",
+      "launchUrl": "/types/interactieve-uitleg/v1/",
+      "schemaUrl": "/types/interactieve-uitleg/v1/schema.json",
+      "exampleDataUrl": "/types/interactieve-uitleg/v1/example.json",
+      "description": "Interactieve les met dynamische panelen, media en bestaande leertools.",
+      "supportsCompletion": true
     }
   ]
 }

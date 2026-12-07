@@ -1,0 +1,63 @@
+{
+  "titel": "Van idee naar uitvoering",
+  "voortgangTonen": true,
+  "slides": [
+    {
+      "id": "intro",
+      "titel": "Welkom",
+      "panelen": [
+        {
+          "id": "uitleg",
+          "type": "tekst",
+          "titel": "Een interactieve les",
+          "tekst": "Lees de uitleg, bekijk de afbeeldingen en oefen daarna met een bestaande leerte tool."
+        }
+      ]
+    },
+    {
+      "id": "beelden",
+      "titel": "Bekijk en beschrijf",
+      "indeling": "horizontaal",
+      "panelen": [
+        {
+          "id": "beelden",
+          "type": "afbeeldingen",
+          "titel": "Voorbeeldbeelden",
+          "afbeeldingen": [
+            {
+              "url": "/types/stappenplan/v1/images/stap-1.svg",
+              "alt": "Voorbeeld van een afbeelding"
+            }
+          ]
+        },
+        {
+          "id": "reflectie",
+          "type": "antwoord",
+          "titel": "Jouw observatie",
+          "tekst": "Wat valt je op?"
+        }
+      ]
+    },
+    {
+      "id": "oefening",
+      "titel": "Oefenen",
+      "indeling": "verticaal",
+      "panelen": [
+        {
+          "id": "instructie",
+          "type": "tekst",
+          "titel": "Aan de slag",
+          "tekst": "Maak de oefening en ga daarna verder. De les registreert dat je de stap zelf hebt bevestigd."
+        },
+        {
+          "id": "quiz",
+          "type": "tool",
+          "titel": "Oefening: juiste volgorde",
+          "url": "/types/juiste-volgorde/v1/",
+          "data": "/types/juiste-volgorde/v1/example.json",
+          "toolId": "demo-interactief-volgorde"
+        }
+      ]
+    }
+  ]
+}
